@@ -1302,20 +1302,20 @@ impl<T: frame_system::Config> WeightInfo for SubstrateWeight<T> {
 		// Proof Size summary in bytes:
 		//  Measured:  `0`
 		//  Estimated: `0`
-		// Minimum execution time: 12_061_000 picoseconds.
-		Weight::from_parts(62_740_927, 0)
-			// Standard Error: 361
-			.saturating_add(Weight::from_parts(123_285, 0).saturating_mul(r.into()))
+		// Minimum execution time: 16_658_000 picoseconds.
+		Weight::from_parts(73_095_985, 0)
+			// Standard Error: 1_106
+			.saturating_add(Weight::from_parts(140_440, 0).saturating_mul(r.into()))
 	}
 	/// The range of component `r` is `[0, 10000]`.
 	fn instr_empty_loop(r: u32, ) -> Weight {
 		// Proof Size summary in bytes:
 		//  Measured:  `0`
 		//  Estimated: `0`
-		// Minimum execution time: 3_326_000 picoseconds.
-		Weight::from_parts(3_151_099, 0)
-			// Standard Error: 50
-			.saturating_add(Weight::from_parts(74_055, 0).saturating_mul(r.into()))
+		// Minimum execution time: 3_728_000 picoseconds.
+		Weight::from_parts(3_954_185, 0)
+			// Standard Error: 23
+			.saturating_add(Weight::from_parts(74_039, 0).saturating_mul(r.into()))
 	}
 	/// Storage: `Revive::PristineCode` (r:1 w:0)
 	/// Proof: `Revive::PristineCode` (`max_values`: None, `max_size`: None, mode: `Measured`)
@@ -2591,20 +2591,20 @@ impl WeightInfo for () {
 		// Proof Size summary in bytes:
 		//  Measured:  `0`
 		//  Estimated: `0`
-		// Minimum execution time: 12_061_000 picoseconds.
-		Weight::from_parts(62_740_927, 0)
-			// Standard Error: 361
-			.saturating_add(Weight::from_parts(123_285, 0).saturating_mul(r.into()))
+		// Minimum execution time: 16_658_000 picoseconds.
+		Weight::from_parts(73_095_985, 0)
+			// Standard Error: 1_106
+			.saturating_add(Weight::from_parts(140_440, 0).saturating_mul(r.into()))
 	}
 	/// The range of component `r` is `[0, 10000]`.
 	fn instr_empty_loop(r: u32, ) -> Weight {
 		// Proof Size summary in bytes:
 		//  Measured:  `0`
 		//  Estimated: `0`
-		// Minimum execution time: 3_326_000 picoseconds.
-		Weight::from_parts(3_151_099, 0)
-			// Standard Error: 50
-			.saturating_add(Weight::from_parts(74_055, 0).saturating_mul(r.into()))
+		// Minimum execution time: 3_728_000 picoseconds.
+		Weight::from_parts(3_954_185, 0)
+			// Standard Error: 23
+			.saturating_add(Weight::from_parts(74_039, 0).saturating_mul(r.into()))
 	}
 	/// Storage: `Revive::PristineCode` (r:1 w:0)
 	/// Proof: `Revive::PristineCode` (`max_values`: None, `max_size`: None, mode: `Measured`)
