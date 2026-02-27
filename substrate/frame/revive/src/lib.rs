@@ -17,6 +17,7 @@
 
 #![doc = include_str!("../README.md")]
 #![allow(rustdoc::private_intra_doc_links)]
+// CI benchmark weight regeneration test — this comment will be removed before merge.
 #![cfg_attr(not(feature = "std"), no_std)]
 #![cfg_attr(feature = "runtime-benchmarks", recursion_limit = "1024")]
 
